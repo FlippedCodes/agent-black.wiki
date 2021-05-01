@@ -1,9 +1,11 @@
+
 # Commands
 
-Here we go in deaph of every command and what arguments are needed. The comands are sorted after importance with the least important one at the top and the most critical one at the bottom. To check what commands you can actually run, please refer to the [Permission Overview](https://github.com/FlippedCode/agent-black/wiki/Bot---Permission-overview).
+Here we go in depth of every command and what arguments are needed. The commands are sorted after importance with the least important one at the top and the most critical one at the bottom. To check what commands you can actually run, please refer to the [Permission Overview](https://github.com/FlippedCode/agent-black/wiki/Bot---Permission-overview).
 
-Requiered arguments are outlined with `<>` breakets and optional argumets are outlined with `[]` breakets. Please also note, that your prefix may vary in the server you are using the command. Here we use simply the default prefix: `a!`
-Example: `a!maincomamnd subcommand <requieredargument> [optionalargument]`
+Required arguments are outlined with `<>` brackets and optional arguments are outlined with `[]` 
+brackets. Please also note, that your prefix may vary in the server you are using the command. Here we use simply the default prefix: `a!`
+Example: `a!maincomamnd subcommand <requieredArgument> [optionalArgument]`
 
 ## Help
 
@@ -31,7 +33,7 @@ Displays some information about the bot.
 
 ## Lookup
 
-Uses the Discord API and the bots batabase to lookup user information. It also shows bans and warns recorded for the user.
+Uses the Discord API and the bot's database to lookup user information. It also shows bans and warns recorded for the user.
 
 `a!lookup`
 
@@ -53,13 +55,13 @@ Warns other servers about a specific user. This command can be used for minor in
 
 ## Alias
 
-Add an alias for secound accounts. This helps the bot to warn other servers better, by linking 2 accounts together.
+Add an alias for second accounts. This helps the bot to warn other servers better, by linking 2 accounts together.
 
 `a!alias [userID1] [userID2]`
 
 ## Ban
 
-Bans a user by ID with reason. Also useful to use, when the user already lef the server.
+Bans a user by ID with reason. Also useful to use, when the user already left the server.
 
 `a!ban [userID] [reason]`
 
@@ -71,7 +73,7 @@ Setup your server to work with the bot.
 
 `a!guild setup [logChannelID] [teamRoleID]`
 
-Disable the bot, so it no longer funcitons. (Mostly used to reset the channels)
+Disable the bot, so it no longer functions. (Mostly used to reset the channels)
 
 `a!guild disable`
 
@@ -81,7 +83,7 @@ Get some insight about the current configuration and synced bans
 
 ## Check all users
 
-Checks all users in current server, if found on banlist. Warning, this can spam a channel for some minutes. Its adviced to run in a log channel used for the bot.
+Checks all users in current server, if found on ban list. Warning, this can spam a channel for some minutes. Its advised to run in a log channel used for the bot.
 
 `a!checkallusers`
 
@@ -115,7 +117,7 @@ Adds all bans from a specific server. [MAINTAINER ONLY]
 
 ## Broadcast
 
-Broadcasts a message to all servers log channels. Mostly used to anounce new bot versions.
+Broadcasts a message to all servers log channels. Mostly used to announce new bot versions.
 
 `a!broadcast [message]`
 
