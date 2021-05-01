@@ -20,7 +20,7 @@ If you decide to partner with the Agent Black Association, you agree to these Te
 The partnership can be terminated by voting from other servers or by the other of the partnering server.
 If your server is leaving the Agent Black Association the owner are obligated to notify an Elite Agent, so the server can be properly removed from the database and is therefore no longer part of the agency.
 **The Agent Black Association gets to keep all bans, that the bot recorded while it was on the server**
-If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers can be casted in order to decide, if a re-entry of the server in question is reasonable. 
+If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers can be casted in order to decide, if a re-entry of the server in question is reasonable.
 
 ### Member invites
 
@@ -41,10 +41,13 @@ You may not export the ban list from the bot in any way, shape, or form. This wi
 ### Data collection
 
 Bot collects the following data with reason:
-Bans with reason their respective servers: Main feature of the bot
-User Tags to user ID association: Used to reverse Search old and current user tags to their respective ID
-Server names, server IDs, channel IDs and role IDs: Needed to make sure Servers are part of the association. It's an extra security feature to prevent unauthorized usage.
-Punishment reasons and timings: Are used for the punishment system
+
+- Bans with reason their respective servers: Main feature of the bot
+- User Tags to user ID association: Used to reverse Search old and current user tags to their respective ID
+- Server names, server IDs, channel IDs and role IDs: Needed to make sure Servers are part of the association. It's an extra security feature to prevent unauthorized usage.
+- Punishment reasons and timings: Are used for the punishment system
+- User provided warn reasons: Warning system
+
 All information stored in the database is only used purely to make the bot operational. We do not sell any data, that gets collected.
 
 ## Ban reasons
