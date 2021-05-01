@@ -45,6 +45,16 @@ Bot collects the following data with reason:
 
 All information stored in the database is only used purely to make the bot operational. We do not sell any data, that gets collected.
 
+### Data sharing
+
+The following data gets shared across Discord for other server mod-teams to look into and maybe ask questions about it in the partnership server:
+
+- Bans with reasons
+- Warns with reasons
+- Server Names
+- Server IDs
+- Punishment reasons and timings
+
 ## Ban reasons
 
 ### Reasonless Bans
