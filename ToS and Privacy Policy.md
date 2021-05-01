@@ -22,11 +22,6 @@ If your server is leaving the Agent Black Association the owner are obligated to
 **The Agent Black Association gets to keep all bans, that the bot recorded while it was on the server**
 If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers can be casted in order to decide, if a re-entry of the server in question is reasonable.
 
-### Member invites
-
-You may invite two more team members to this server, preferably not in your timezone.
-We need to verify new members as apart of a partnered server. Furthermore, posting a public link to the discord is not permitted; invite links shall not have a duration longer than 24 hours for one use. The administration will revoke permanent invites.
-
 ## Discord Bot
 
 ### General information
