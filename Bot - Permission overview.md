@@ -1,10 +1,10 @@
 # Permission Overview
 
-In this page we look at who can run which commands.
+In this page we look at who can run which commands. This is important to not cause any data leaks or unwanted actions through the bot.
 
 ## Everyone
 
-These commands are seen as non critical and can be run by everyone:
+These commands are seen as non-critical and can be run by everyone.
 
 - `help`
 - `ping`
@@ -13,7 +13,7 @@ These commands are seen as non critical and can be run by everyone:
 
 ## Teammembers
 
-Only runnable when they are a teammember in a participating server:
+Only runable when they are a team member in a participating server:
 
 - `lookup`
 - `warn`
@@ -21,20 +21,20 @@ Only runnable when they are a teammember in a participating server:
 
 ## Ban Members - Permission
 
-These commands requiere ban permissions by the user.
+These commands require Ban Members permissions by the user.
 
 - `ban`
 
 ## Manage Server - Permission
 
-These commands requiere ban permissions by the user.
+These commands require Manage Server permissions by the user.
 
 - `guild`
 - `checkallusers`
 
 ## Maintainer
 
-Maintainers are admins and teamembers that maintain the bot.
+Maintainers are admins and team members that maintain the bot.
 
 - `guildmgr`
 - `maintainer`
