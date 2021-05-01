@@ -43,6 +43,6 @@ Maintainers are admins and team members that maintain the bot.
 
 ## Owner
 
-Only I (the owner) can run these commands as they are highly critical.
+Only the owner of the bot can run these commands as they are highly critical.
 
 - `eval`
