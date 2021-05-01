@@ -1,1 +1,1 @@
-# [Go back Home](https://github.com/FlippedCode/agent-black/wiki)
+[Go back Home](https://github.com/FlippedCode/agent-black/wiki)
