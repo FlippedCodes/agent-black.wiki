@@ -1,4 +1,4 @@
-# Adress to the ToS and Privacy Policy
+# ToS and Privacy Policy
 
 By using our Services, you are agreeing to these terms. Please read the ToS and Privacy Policy [here](https://github.com/FlippedCode/agent-black/wiki/ToS-and-Privacy-Policy) before adding the bot.
 
