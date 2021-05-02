@@ -1,1 +1,1 @@
-[Home](https://github.com/FlippedCode/agent-black/wiki) | [Terms of Service](https://github.com/FlippedCode/agent-black/wiki/ToS-and-Privacy-Policy) | [Privacy Policy](https://github.com/FlippedCode/agent-black/wiki/ToS-and-Privacy-Policy)
+[Home](https://github.com/FlippedCode/agent-black/wiki) | [Terms of Service](https://github.com/FlippedCode/agent-black/wiki/ToS-and-Privacy-Policy) | [Privacy Policy](https://github.com/FlippedCode/agent-black/wiki/ToS-and-Privacy-Policy) | [Read Me](https://github.com/FlippedCode/agent-black#readme)
