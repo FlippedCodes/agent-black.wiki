@@ -77,6 +77,10 @@ Disable the bot, so it no longer functions. (Mostly used to reset the channels)
 
 `a!guild disable`
 
+Enable the bot, if the setup has been already completed before.
+
+`a!guild enable`
+
 Get some insight about the current configuration and synced bans
 
 `a!guild stats`
