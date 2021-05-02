@@ -4,6 +4,7 @@ Here you can find some useful information that is not retained within the bot. I
 
 ## Table of Contents
 
+0. [Read Me](https://github.com/FlippedCode/agent-black#readme)
 1. [Bot - Getting Started](https://github.com/FlippedCode/agent-black/wiki/Bot---Getting-Started)
 2. [Bot - Commands](https://github.com/FlippedCode/agent-black/wiki/Bot---Commands)
 3. [Bot - Permission overview](https://github.com/FlippedCode/agent-black/wiki/Bot---Permission-overview)
