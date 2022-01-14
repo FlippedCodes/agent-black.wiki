@@ -9,20 +9,6 @@ These Terms of Service are in place to protect the discord server and the bot as
 
 In order to take part in our service, your server must also follow Discord’s Terms of Service.
 
-## Partnership and Server
-
-### Partnering with Agent Black Association
-
-If you decide to partner with the Agent Black ("AB") Association, you agree to these Terms of Service. If these Terms are violated, broken or exploited, it may result in restricted usage or even a partnership termination.
-
-### Terminating the partnership
-
-The partnership can be terminated by voting from other servers or by the AB staff.
-If your server is leaving the ABA the owner is obligated to remove the bot from their server and leave the ABA-server.
-**The ABA gets to keep all bans and the server name, that the bot recorded while it was on the server!**
-If the owner of the server wants to have their data removed, they can request it by the owner of ABA on their [Discord server](https://discord.gg/QhfnAWgEMS)
-If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers and/or AB staff can be casted in order to decide, if a re-entry of the server in question is reasonable.
-
 ## Discord Bot
 
 ### General information
@@ -55,6 +41,20 @@ The following data gets shared across Discord for other server mod-teams to look
 - Server Names
 - Server IDs
 - Punishment reasons and timings
+
+## Partnership and Server
+
+### Partnering with Agent Black Association
+
+If you decide to partner with the Agent Black ("AB") Association, you agree to these Terms of Service. If these Terms are violated, broken or exploited, it may result in restricted usage or even a partnership termination.
+
+### Terminating the partnership and bot usage
+
+The partnership can be terminated by voting from other servers or by the AB staff.
+If your server is leaving the ABA the owner is obligated to remove the bot from their server and leave the ABA-server.
+**The ABA gets to keep all bans and the server name, that the bot recorded while it was on the server!**
+If the owner of the server wants to have their data removed, they can request it by the owner of ABA on their [Discord server](https://discord.gg/QhfnAWgEMS)
+If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers and/or AB staff can be casted in order to decide, if a re-entry of the server in question is reasonable.
 
 ## Ban reasons
 
