@@ -25,7 +25,7 @@ When you got the information, fill it into the command below and run it in any c
 
 > Please note that the channel needs to be visible for the bot to see and the team role needs to exist.
 
-`a!guild setup <logChannelID> <teamRoleID>`
+`/guild setup <logChannelID> <teamRoleID>`
 
 After you run the command you need to confirm the Terms of Service.
 
